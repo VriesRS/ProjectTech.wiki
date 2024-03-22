@@ -17,7 +17,7 @@ Ik ben deze week heel erg bezig geweest om een automatische slider te maken van 
 
 #### Welke oplossingen kan ik gebruiken in mijn product?
 
-Ik heb hier voor voornamelijk puur css gebruikt.
+Ik heb hier voornamelijk puur css gebruikt.
 Ook is hier een mogelijkheid om het met js, maar dit werkt een stuk beter dan js.
 
 #### Welke is het meest geschikt en waarom?
