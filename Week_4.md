@@ -1,19 +1,25 @@
 # week_4
-In week 6 heb ik mijn verdiept in mijn favorieten pagina. Hier heb ik de basis van gemaakt en een begin aan het wat mooier maken.
+In week 4 heb ik mijn verdiept in het gebruik van css en js.
 
 ## Product
 In welke onderwerpen (technische/visual/interactie) heb je je deze week verdiept?
-Ik ben deze week heel erg bezig geweest om een automatische slider te maken van een paar images.
+Ik ben deze week heel erg bezig geweest om alle eerder opgeven opdrachten te maken en herhalen door op andere manieren te gebruiken.
+Daarnaast hebben we in deze week het hoofd idee bedacht.
 
 ## Proces
 Welke oplossingen kan ik gebruiken in mijn product?
-Ik heb hier voornamelijk puur css gebruikt. Ook is hier een mogelijkheid om het met js, maar dit werkt een stuk beter dan js.
+Ik heb deze week niet echt oplossingen gebruikt maar meer geoefenend met de stof die aangeleverd is. Hierin heb ik veel geoefend met css en js.
+
 
 ### Welke is het meest geschikt en waarom?
-Css heb ik leuker kunnen gebruiken. Ik kon er meer mee kunnen doen en heb ik zonder verder onderzoek kunnen doen.
+Css heb ik leuker kunnen gebruiken. Ik kon er meer mee kunnen doen en heb ik zonder verder onderzoek kunnen toepassen voor js heb ik wel een beetje research moeten doen.
 
 ### Dingen die ik geleerd heb in het proces
-Ik heb in dit proces niet echt wat geleerd, ik heb voornamelijk eerdere kennis her gebruikt. Wel heb ik dit terug gezocht in eerdere noties om zo het beste resultaat te krijgen.
+Ik heb mijn kennis over het hergebruiken van de stof van de javascript en css kunnen verbreden. Om zo het project makkelijker te laten verlopen
 
 ## Feedbackvragen
+* Hebben we nu ons eind idee op orde
+* Is iedereen te vreden met de indeling
+
 ## Hulpvragen
+*  Nog niet
