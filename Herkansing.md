@@ -31,11 +31,11 @@ Ik heb op mijn stage aan een software developer gevraagd of ik beter een library
  
 
 ### Feedbackvragen
-Is deze functie zo goed genoeg?
-heb ik wel genoeg verbreding gedaan voor de docenten?
+1. Is deze functie zo goed genoeg?
+2. Heb ik zo wel genoeg verbreding gedaan voor de docenten?
 ### Hulpvragen
 De hulpvragen die ik had heb ik met mijn broer besproken. Dat is ook een it-er die codeert.
 Die waren dingen als:
-Hoe krijg ik een image uit de lijst gepakt met css?
-Waarom pakt die hem er zo uit?
-Hoe roep ik een library precies aan?
+1. Hoe krijg ik een image uit de lijst gepakt met css?
+2. Waarom pakt die hem er zo uit?
+3. Hoe roep ik een library precies aan?
