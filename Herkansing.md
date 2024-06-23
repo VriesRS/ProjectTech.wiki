@@ -13,7 +13,7 @@ Voor het andere idee dat ik had. Hier gaat het om dat er een img veranderd als j
 Heb ik eerst gezocht of daar ook een library voor was of dat ik het zelf moest schrijven. Ik heb er zelf niet een gevonden. Dus werd de andere manier om het zelf uit losse pols te typen.
 
 ### Welke is het meest geschikt en waarom?
-Ik heb voor de sleepbare lijst de keuze gemaakt om een library te gebruiken. Aangezien ik die nog nooit eerder gebruikt had. En dus er wat van kon leren. Daarnaast leek het mijn ook onnodig om zelf veel code te typen als je het aan de hand van iemand anders zijn library kan gebruiken.
+Ik heb voor de sleepbare lijst de keuze gemaakt om een library te gebruiken. Aangezien ik die nog nooit eerder gebruikt had. En dus er wat van kon leren. Daarnaast leek het mijn ook onnodig om zelf veel code te typen als je het aan de hand van iemand anders zijn library kan gebruiken. Ook had ik het aan iemand anders gevraagd (daarover hieronder meer)
 
 Voor de andere Feature heb ik het uit eindelijk zelf moeten typen met de hulp van mijn broer en online video's. Dit was eigenlijk de enige manier aangezien ik verder geen andere werkende manieren had gevonden.
 
@@ -21,6 +21,14 @@ Voor de andere Feature heb ik het uit eindelijk zelf moeten typen met de hulp va
 Ik heb ik deze herkansing geleerd om een library te gebruiken in een eigen opzette site en niet alleen via codepen. Ook heb ik deze herkansing meer geleerd over het gebruik van javascript. Ik heb deze weken voornamelijk mijn kennis uit kunnen breiden over de mogelijkheden met library's en van javascript.
 
 ## Evaluatie
+
+### Evaluatiemethode + Uitleg
+* Ik heb met een Expert interview onderzoek gedaan naar hoe ik het beste de code kon gaan schrijven.
+Ik heb op mijn stage aan een software developer gevraagd of ik beter een library kon gebruiken of zelf schrijven. Hij gaf hierbij aan dat een library handiger is en liet mij ook wat verschillen zien.
+
+* Hierin heb ik dus ook gelijk Bench Mark creation kunnen gebruiken. Doormiddel van het vergelijken van de library en zelf geschreven code. Hieruit ook wel gehaald dat een library niet altijd beter is. Maar dat hangt af van de kwaliteit van de library.
+
+ 
 
 ### Feedbackvragen
 Is deze functie zo goed genoeg?
