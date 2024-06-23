@@ -23,10 +23,10 @@ Ik heb ik deze herkansing geleerd om een library te gebruiken in een eigen opzet
 ## Evaluatie
 
 ### Evaluatiemethode + Uitleg
-* Ik heb met een Expert interview onderzoek gedaan naar hoe ik het beste de code kon gaan schrijven.
+* Ik heb met een **Expert interview** onderzoek gedaan naar hoe ik het beste de code kon gaan schrijven.
 Ik heb op mijn stage aan een software developer gevraagd of ik beter een library kon gebruiken of zelf schrijven. Hij gaf hierbij aan dat een library handiger is en liet mij ook wat verschillen zien.
 
-* Hierin heb ik dus ook gelijk Bench Mark creation kunnen gebruiken. Doormiddel van het vergelijken van de library en zelf geschreven code. Hieruit ook wel gehaald dat een library niet altijd beter is. Maar dat hangt af van de kwaliteit van de library.
+* Hierin heb ik dus ook gelijk **Benchmark creation** kunnen gebruiken. Doormiddel van het vergelijken van de library en zelf geschreven code. Hieruit ook wel gehaald dat een library niet altijd beter is. Maar dat hangt af van de kwaliteit van de library.
 
  
 
